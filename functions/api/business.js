@@ -3,7 +3,7 @@ const OWNER_EMAIL='howdy@kanabsports.com';
 export async function onRequestGet({request,env}){
   if(!env.SPORTS_DB)return json({error:'Database unavailable.'},503);
   const session=await authenticate(request,env.SPORTS_DB);if(!session)return json({error:'Unauthorized.'},401);
-  await schema(env.SPORTS_DB);await seedStartingLedger(env.SPORTS_DB);await seedAlways(env.SPORTS_DB);
+  await schema(env.SPORTS_DB);await seedStartingLedger(env.SPORTS_DB);await seedAlways(env.SPORTS_DB);await postMonthlyExpenses(env.SPORTS_DB);
   const [transactions,sponsors,mileage,categories]=await Promise.all([
     env.SPORTS_DB.prepare(`SELECT id,type,date,amount,category,vendor,description,source,created_at FROM business_transactions ORDER BY date DESC,created_at DESC`).all(),
     env.SPORTS_DB.prepare(`SELECT id,name,contact_email,amount,frequency,status,next_due,notes,created_at,updated_at FROM business_sponsors ORDER BY name`).all(),
@@ -16,7 +16,7 @@ export async function onRequestGet({request,env}){
 export async function onRequestPost({request,env}){
   if(!env.SPORTS_DB)return json({error:'Database unavailable.'},503);
   const session=await authenticate(request,env.SPORTS_DB);if(!session)return json({error:'Unauthorized.'},401);
-  await schema(env.SPORTS_DB);await seedStartingLedger(env.SPORTS_DB);await seedAlways(env.SPORTS_DB);
+  await schema(env.SPORTS_DB);await seedStartingLedger(env.SPORTS_DB);await seedAlways(env.SPORTS_DB);await postMonthlyExpenses(env.SPORTS_DB);
   try{
     const body=await request.json(),action=clean(body.action,30),type=clean(body.type,30);
     if(!['add','update'].includes(action))return json({error:'Unsupported action.'},400);
@@ -35,7 +35,11 @@ export async function onRequestPost({request,env}){
       const save=editing
         ?env.SPORTS_DB.prepare(`UPDATE business_transactions SET date=?,amount=?,category=?,vendor=?,description=? WHERE id=? AND type=?`).bind(date,amount,category,vendor,description,id,type)
         :env.SPORTS_DB.prepare(`INSERT INTO business_transactions (id,type,date,amount,category,vendor,description,source,created_at) VALUES (?,?,?,?,?,?,?,'manual',datetime('now')) ON CONFLICT(id) DO NOTHING`).bind(id,type,date,amount,category,vendor,description);
-      const statements=[save];if(category)statements.push(env.SPORTS_DB.prepare(`INSERT OR IGNORE INTO business_categories (name) VALUES (?)`).bind(category));
+      const statements=[save];
+      if(!editing&&type==='expense'&&body.monthly==='yes'){
+        if(!key)return json({error:'Reopen the expense form before saving a recurring entry.'},400);
+        statements.push(env.SPORTS_DB.prepare(`INSERT OR IGNORE INTO business_monthly (id,start_date,amount,category,vendor,description) VALUES (?,?,?,?,?,?)`).bind(id,date,amount,category,vendor,description));
+      }if(category)statements.push(env.SPORTS_DB.prepare(`INSERT OR IGNORE INTO business_categories (name) VALUES (?)`).bind(category));
       await env.SPORTS_DB.batch(statements);
       if(key&&!editing){const row=await env.SPORTS_DB.prepare('SELECT * FROM business_transactions WHERE id=?').bind(id).first();if(!row||Object.entries({type,date,amount,category,vendor,description}).some(([k,v])=>row[k]!==v))return json({error:'An earlier version of this entry was already saved. Check the ledger before editing it.'},409)}
       return json({success:true,id});
@@ -65,6 +69,22 @@ async function schema(db){
   await db.prepare(`CREATE TABLE IF NOT EXISTS business_sponsors (id TEXT PRIMARY KEY,name TEXT NOT NULL,contact_email TEXT,amount REAL NOT NULL DEFAULT 0,frequency TEXT NOT NULL DEFAULT 'Annual',status TEXT NOT NULL DEFAULT 'Due',next_due TEXT,notes TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();
   await db.prepare(`CREATE TABLE IF NOT EXISTS business_mileage (id TEXT PRIMARY KEY,date TEXT NOT NULL,starting_point TEXT,destination TEXT,purpose TEXT NOT NULL,miles REAL NOT NULL DEFAULT 0,notes TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();
   await db.prepare(`INSERT OR IGNORE INTO business_categories (name) SELECT DISTINCT TRIM(category) FROM business_transactions WHERE TRIM(COALESCE(category,''))<>''`).run();
+}
+
+// Materialize each due month on ledger access. Fixed IDs preserve later edits and make retries safe.
+async function postMonthlyExpenses(db){
+  await db.prepare(`CREATE TABLE IF NOT EXISTS business_monthly (
+    id TEXT PRIMARY KEY,start_date TEXT NOT NULL,amount REAL NOT NULL,category TEXT,vendor TEXT,description TEXT
+  )`).run();
+  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  await db.prepare(`WITH RECURSIVE months(id,month) AS (
+    SELECT id,date(start_date,'start of month','+1 month') FROM business_monthly
+    UNION ALL SELECT id,date(month,'+1 month') FROM months WHERE month < date(?1,'start of month')
+  ), due AS (
+    SELECT r.*,min(date(m.month,'+1 month','-1 day'),substr(m.month,1,8)||substr(r.start_date,9,2)) AS due_date
+    FROM months m JOIN business_monthly r ON m.id=r.id
+  ) INSERT OR IGNORE INTO business_transactions(id,type,date,amount,category,vendor,description,source)
+    SELECT id||':'||due_date,'expense',due_date,amount,category,vendor,description,'monthly' FROM due WHERE due_date<=?1`).bind(today).run();
 }
 
 async function seedAlways(db){

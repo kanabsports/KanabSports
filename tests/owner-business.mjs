@@ -55,3 +55,11 @@ assert.equal((await req({...manual,action:'update',amount:25})).status,200);
 await get();assert.equal(db.sql.prepare("SELECT COUNT(*) AS n FROM business_transactions WHERE lower(vendor) LIKE '%invideo%'").get().n,1);
 assert.equal((await api.onRequestPost({request:new Request('https://example.test/api/business',{method:'POST',body:JSON.stringify({...original,action:'update',amount:1})}),env:{SPORTS_DB:db}})).status,401);
 console.log('PASS: amount edits, stable IDs, persistent categories, invalid/missing entries, sponsor/mileage note preservation, edited seed deduplication, unauthorized edits.');
+
+const monthly={action:'add',type:'expense',vendor:'Example',category:'Software',description:'Monthly plan',amount:19,monthly:'yes',requestId:crypto.randomUUID(),date:'2024-01-31'};
+assert.equal((await req(monthly)).status,200);
+assert.equal((await req(monthly)).status,200);
+for(let i=0;i<2;i++)await get();
+const months=db.sql.prepare("SELECT date,amount FROM business_transactions WHERE vendor='Example' AND date<='2024-03-31' ORDER BY date").all();
+assert.deepEqual(months.map(m=>[m.date,m.amount]),[['2024-01-31',19],['2024-02-29',19],['2024-03-31',19]]);
+console.log('PASS: monthly expense catch-up, short months and duplicate submissions.');
