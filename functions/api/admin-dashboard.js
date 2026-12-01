@@ -1,4 +1,5 @@
-const OWNER_EMAIL='howdy@kanabsports.com';
+import {authenticate,PRIMARY_OWNER_EMAIL as OWNER_EMAIL} from '../_lib/admin-access.js';
+export {authenticate} from '../_lib/admin-access.js';
 
 export async function onRequestGet({request,env}){
   if(!env.SPORTS_DB)return json({authenticated:false},503);
@@ -14,23 +15,29 @@ export async function onRequestGet({request,env}){
   const [verified,last,adminUser,coachRows,teamRows,registrationRows]=await Promise.all([
     env.SPORTS_DB.prepare(`SELECT COUNT(*) AS count FROM coach_access_requests WHERE status='approved'`).first(),
     env.SPORTS_DB.prepare(`SELECT MAX(COALESCE(published_at,reviewed_at,created_at)) AS at FROM coach_submissions WHERE status='approved'`).first(),
-    env.SPORTS_DB.prepare(`SELECT email FROM admin_users WHERE email=? LIMIT 1`).bind(OWNER_EMAIL).first(),
+    env.SPORTS_DB.prepare(`SELECT email FROM admin_users WHERE email=? LIMIT 1`).bind(session.email).first(),
     env.SPORTS_DB.prepare(`SELECT id,name,email,organization,sport,role,status,created_at,reviewed_at FROM coach_access_requests ORDER BY created_at DESC LIMIT 100`).all(),
     env.SPORTS_DB.prepare(`SELECT team,sport,MAX(activity_at) AS activity_at FROM (SELECT team,sport,created_at AS activity_at FROM coach_documents WHERE team!='' UNION ALL SELECT team,sport,created_at AS activity_at FROM coach_submissions WHERE team IS NOT NULL AND team!='') GROUP BY team,sport ORDER BY activity_at DESC LIMIT 100`).all(),
     env.SPORTS_DB.prepare(`SELECT id,title,sport,ages,price,deadline,season_dates,status,registration_url,updated_at FROM registrations ORDER BY updated_at DESC`).all()
   ]);
-  return json({authenticated:true,user:{email:session.email,role:'Owner',hasPassword:Boolean(adminUser)},stats:{pending:items.length,verifiedCoaches:Number(verified?.count||0),updatesNeeded:0,lastPublished:last?.at||null},items,recent:recent.results||[],coaches:coachRows.results||[],teams:teamRows.results||[],registrations:registrationRows.results||[],health:{database:true,email:Boolean(env.RESEND_API_KEY),site:true}});
+  return json({authenticated:true,user:{email:session.email,role:session.isPrimaryOwner?'Owner':'Administrator',canManageAdmins:session.isPrimaryOwner,hasPassword:Boolean(adminUser)},stats:{pending:items.length,verifiedCoaches:Number(verified?.count||0),updatesNeeded:0,lastPublished:last?.at||null},items,recent:recent.results||[],coaches:coachRows.results||[],teams:teamRows.results||[],registrations:registrationRows.results||[],health:{database:true,email:Boolean(env.RESEND_API_KEY),site:true}});
 }
 
 export async function onRequestPost({request,env}){
+  if(request.headers.get('Origin')!==new URL(request.url).origin)return json({success:false,error:'Open the admin console to make changes.'},403);
   if(!env.SPORTS_DB)return json({success:false,error:'Database unavailable.'},503);const session=await authenticate(request,env.SPORTS_DB);if(!session)return json({success:false,error:'Your admin session has expired.'},401);
   try{const body=await request.json(),kind=clean(body.kind,40),id=clean(body.id,100),action=clean(body.action,30);await dataSchema(env.SPORTS_DB);
     if(action==='set_password'){
       const password=String(body.password||'');if(password.length<12)return json({success:false,error:'Use at least 12 characters.'},400);if(password.length>200)return json({success:false,error:'That password is too long.'},400);
       const saltBytes=crypto.getRandomValues(new Uint8Array(16)),salt=Array.from(saltBytes,b=>b.toString(16).padStart(2,'0')).join(''),iterations=50000,hash=await passwordHash(password,salt,iterations);
-      await env.SPORTS_DB.prepare(`INSERT INTO admin_users (email,password_hash,password_salt,password_iterations,updated_at) VALUES (?,?,?,?,datetime('now')) ON CONFLICT(email) DO UPDATE SET password_hash=excluded.password_hash,password_salt=excluded.password_salt,password_iterations=excluded.password_iterations,updated_at=datetime('now')`).bind(OWNER_EMAIL,hash,salt,iterations).run();
-      const current=(request.headers.get('Cookie')||'').match(/(?:^|;\s*)ks_admin=([^;]+)/)?.[1];
-      if(current)await env.SPORTS_DB.prepare('DELETE FROM admin_sessions WHERE email=? AND token_hash<>?').bind(OWNER_EMAIL,await sha256(decodeURIComponent(current))).run();
+      const saved=await env.SPORTS_DB.prepare(`INSERT INTO admin_users (email,password_hash,password_salt,password_iterations,updated_at)
+        SELECT ?1,?2,?3,?4,datetime('now') WHERE EXISTS (SELECT 1 FROM admin_sessions WHERE email=?1 AND token_hash=?5 AND datetime(expires_at)>datetime('now'))
+        AND (?1=?6 OR EXISTS (SELECT 1 FROM admin_grants WHERE email=?1 AND grant_id=?7 AND status='active'))
+        ON CONFLICT(email) DO UPDATE SET password_hash=excluded.password_hash,password_salt=excluded.password_salt,password_iterations=excluded.password_iterations,updated_at=datetime('now')`)
+        .bind(session.email,hash,salt,iterations,session.sessionHash,OWNER_EMAIL,session.grantId).run();
+      if(!saved.meta?.changes)return json({success:false,error:'Your admin session has expired.'},401);
+      await env.SPORTS_DB.prepare('DELETE FROM admin_sessions WHERE email=? AND token_hash<>?').bind(session.email,session.sessionHash).run();
+      await env.SPORTS_DB.prepare('DELETE FROM admin_login_tokens WHERE email=?').bind(session.email).run();
       return json({success:true});
     }
     if(action==='save_registration'){
@@ -60,8 +67,6 @@ export async function onRequestPost({request,env}){
   }catch(error){console.error('admin action error',error);return json({success:false,error:'The action could not be completed.'},500)}
 }
 
-export async function authenticate(request,db){await authSchema(db);const cookie=request.headers.get('Cookie')||'',match=cookie.match(/(?:^|;\s*)ks_admin=([^;]+)/);if(!match)return null;const hash=await sha256(decodeURIComponent(match[1]));return db.prepare(`SELECT email FROM admin_sessions WHERE token_hash=? AND email=? AND datetime(expires_at)>datetime('now') LIMIT 1`).bind(hash,OWNER_EMAIL).first()}
-async function authSchema(db){await db.prepare(`CREATE TABLE IF NOT EXISTS admin_sessions (id TEXT PRIMARY KEY,email TEXT NOT NULL,token_hash TEXT NOT NULL UNIQUE,expires_at TEXT NOT NULL,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();await db.prepare(`CREATE TABLE IF NOT EXISTS admin_users (email TEXT PRIMARY KEY,password_hash TEXT NOT NULL,password_salt TEXT NOT NULL,password_iterations INTEGER NOT NULL,updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run()}
 async function dataSchema(db){await db.prepare(`CREATE TABLE IF NOT EXISTS coach_access_requests (id TEXT PRIMARY KEY,name TEXT NOT NULL,email TEXT NOT NULL,organization TEXT NOT NULL,sport TEXT NOT NULL,role TEXT NOT NULL,phone TEXT,team_url TEXT,message TEXT,status TEXT NOT NULL DEFAULT 'pending',review_token_hash TEXT,review_expires_at TEXT,reviewed_at TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();try{await db.prepare(`ALTER TABLE coach_access_requests ADD COLUMN access_code_hash TEXT`).run()}catch{}await db.prepare(`CREATE TABLE IF NOT EXISTS coach_documents (id TEXT PRIMARY KEY,verification_id TEXT NOT NULL,name TEXT NOT NULL,email TEXT NOT NULL,sport TEXT NOT NULL,team TEXT NOT NULL,document_type TEXT NOT NULL,season TEXT NOT NULL,notes TEXT,filename TEXT NOT NULL,byte_size INTEGER NOT NULL,status TEXT NOT NULL DEFAULT 'pending',review_token_hash TEXT,review_expires_at TEXT,is_test INTEGER NOT NULL DEFAULT 0,test_expires_at TEXT,reviewed_at TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();await db.prepare(`CREATE TABLE IF NOT EXISTS coach_submissions (id TEXT PRIMARY KEY,source TEXT NOT NULL,type TEXT NOT NULL,name TEXT,email TEXT,team TEXT,sport TEXT,event_date TEXT,opponent TEXT,result TEXT,link TEXT,message TEXT,status TEXT NOT NULL DEFAULT 'pending',review_token_hash TEXT,review_expires_at TEXT,reviewed_at TEXT,published_at TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run();await db.prepare(`CREATE TABLE IF NOT EXISTS registrations (id TEXT PRIMARY KEY,title TEXT NOT NULL,sport TEXT NOT NULL,ages TEXT,price TEXT,deadline TEXT,season_dates TEXT,status TEXT NOT NULL,registration_url TEXT,updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run()}
 function makeCode(){const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',b=crypto.getRandomValues(new Uint8Array(8));return Array.from(b,x=>chars[x%chars.length]).join('')}
 async function sha256(v){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return Array.from(new Uint8Array(h),b=>b.toString(16).padStart(2,'0')).join('')}
