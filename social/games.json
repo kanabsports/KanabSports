@@ -70,5 +70,17 @@
     "publishedAt": "2026-12-02T04:23:32Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-wayne-bicknell/12-1-2026/?c=d6ebfbb9-fc2e-4c4e-bfdc-5dbecf7b792f"
+  },
+  {
+    "id": "basketball-2026-12-01-bryce-valley",
+    "sport": "Basketball",
+    "team": "Cowboys",
+    "opponent": "Bryce Valley",
+    "teamScore": 68,
+    "opponentScore": 50,
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-02T06:35:49Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/bryce-valley-tropic-vs-kanab/12-1-2026/?c=f7c37235-f606-4954-8407-cd177eae26d8"
   }
 ]
