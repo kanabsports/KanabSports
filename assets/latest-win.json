@@ -1,12 +1,12 @@
 {
-  "id": "basketball-2026-11-24-valley",
-  "sport": "Basketball",
-  "team": "Cowboys",
-  "opponent": "Valley",
-  "teamScore": 50,
-  "opponentScore": 46,
-  "date": "2026-11-24",
-  "publishedAt": "2026-11-25T07:23:54Z",
+  "id": "girls-basketball-2026-12-01-wayne",
+  "sport": "Girls Basketball",
+  "team": "Lady Cowboys",
+  "opponent": "Wayne",
+  "teamScore": 53,
+  "opponentScore": 26,
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-02T04:23:32Z",
   "level": "win",
-  "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/kanab-vs-valley-orderville/11-24-2026/?c=88884512-bbfb-468a-b42e-60114a07fac3"
+  "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-wayne-bicknell/12-1-2026/?c=d6ebfbb9-fc2e-4c4e-bfdc-5dbecf7b792f"
 }
