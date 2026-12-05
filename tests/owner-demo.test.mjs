@@ -39,7 +39,7 @@ assert.equal(demoRole(stale),'head');assert.equal((await middleware({request:sta
 assert.match(decorateDemo('<html><head><script>app()</script></head></html>','head'),/<head><script src="\/assets\/owner-demo.js" data-role="head"><\/script><script>app/);
 await control({request:req('/api/owner-demo',{body:{action:'reset'}}),env});team=await (await demoApi(req('/api/team-connection?code=KS-DEMO'),env,'parent')).json();assert.equal(team.team.messages.length,1);
 assert.equal(calls,0);
-assert.deepEqual(sql.prepare("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name").all().map(x=>x.name),['admin_sessions','admin_users','owner_demo_state','session_reviews']);
+assert.deepEqual(sql.prepare("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name").all().map(x=>x.name),['admin_grants','admin_login_tokens','admin_sessions','admin_users','owner_demo_state','session_reviews']);
 const exit=await control({request:req('/api/owner-demo',{body:{action:'exit'}}),env});assert.match(exit.headers.get('Set-Cookie'),/Max-Age=0/);
 const logout=new Request(origin+'/api/admin-auth',{method:'POST',headers:{Origin:origin,Cookie:'ks_admin=owner-session'},body:new URLSearchParams({action:'logout'})});
 assert.equal((await auth({request:logout,env})).status,200);assert.equal(sql.prepare('SELECT count(*) n FROM admin_sessions').get().n,0);

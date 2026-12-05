@@ -4,7 +4,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {onRequest} from '../functions/api/owner-push.js';
 import {notifyOwner} from '../functions/_lib/owner-push.js';
 const sql=new DatabaseSync(':memory:');
-const db={prepare(query){return {args:[],bind(...args){this.args=args;return this},async run(){return sql.prepare(query).run(...this.args)},async first(){return sql.prepare(query).get(...this.args)},async all(){return {results:sql.prepare(query).all(...this.args)}}}}};
+const db={prepare(query){return {args:[],bind(...args){this.args=args;return this},async run(){return {meta:{changes:sql.prepare(query).run(...this.args).changes}}},async first(){return sql.prepare(query).get(...this.args)},async all(){return {results:sql.prepare(query).all(...this.args)}}}}};
 sql.exec('CREATE TABLE admin_sessions (email TEXT,token_hash TEXT,expires_at TEXT)');
 const hash=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('owner-test'))).toString('hex');
 sql.prepare("INSERT INTO admin_sessions VALUES ('howdy@kanabsports.com',?,'2099-01-01')").run(hash);
