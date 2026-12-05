@@ -82,5 +82,29 @@
     "publishedAt": "2026-12-02T06:35:49Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/bryce-valley-tropic-vs-kanab/12-1-2026/?c=f7c37235-f606-4954-8407-cd177eae26d8"
+  },
+  {
+    "id": "basketball-2026-12-04-pinon",
+    "sport": "Basketball",
+    "team": "Cowboys",
+    "opponent": "Pinon",
+    "teamScore": 74,
+    "opponentScore": 34,
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-05T04:02:43Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/inter-state/basketball/game/kanab-ut-vs-pinon-az/12-4-2026/?c=d86a0582-3906-4f42-b8ce-9034ad6ef719"
+  },
+  {
+    "id": "basketball-2026-12-04-el-capitan",
+    "sport": "Basketball",
+    "team": "Cowboys",
+    "opponent": "El Capitan",
+    "teamScore": 70,
+    "opponentScore": 52,
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-05T04:02:43Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/inter-state/basketball/game/el-capitan-colorado-city-az-vs-kanab-ut/12-4-2026/?c=a70367af-e7b1-4102-b9d5-10a4af0263cd"
   }
 ]
