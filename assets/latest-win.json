@@ -1,12 +1,12 @@
 {
-  "id": "girls-basketball-2026-12-01-wayne",
-  "sport": "Girls Basketball",
-  "team": "Lady Cowboys",
-  "opponent": "Wayne",
-  "teamScore": 53,
-  "opponentScore": 26,
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-02T04:23:32Z",
+  "id": "basketball-2026-12-04-el-capitan",
+  "sport": "Basketball",
+  "team": "Cowboys",
+  "opponent": "El Capitan",
+  "teamScore": 70,
+  "opponentScore": 52,
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-05T04:02:43Z",
   "level": "win",
-  "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-wayne-bicknell/12-1-2026/?c=d6ebfbb9-fc2e-4c4e-bfdc-5dbecf7b792f"
+  "maxprepsUrl": "https://www.maxpreps.com/inter-state/basketball/game/el-capitan-colorado-city-az-vs-kanab-ut/12-4-2026/?c=a70367af-e7b1-4102-b9d5-10a4af0263cd"
 }
