@@ -219,7 +219,7 @@
       "providerStatus": "PENDING"
     },
     "STORY": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "basketball-2026-11-24-valley",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-STORY",
@@ -237,7 +237,12 @@
           "alertedAt": "2026-11-25T07:24:50Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461511035,
+      "uuid": "7722695406861765554",
+      "scheduledAt": "2026-12-09T14:21:00-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7722695406861765554",
+      "providerStatus": "PENDING"
     }
   },
   "girls-basketball-2026-12-01-wayne": {
