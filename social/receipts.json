@@ -193,7 +193,7 @@
   },
   "basketball-2026-11-24-valley": {
     "POST": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "basketball-2026-11-24-valley",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-POST",
@@ -211,7 +211,12 @@
           "alertedAt": "2026-11-25T07:24:50Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461510596,
+      "uuid": "8995369819112948604",
+      "scheduledAt": "2026-12-09T14:20:40-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=8995369819112948604",
+      "providerStatus": "PENDING"
     },
     "STORY": {
       "status": "claimed",
