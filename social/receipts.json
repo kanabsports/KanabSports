@@ -85,7 +85,7 @@
   },
   "girls-basketball-2026-11-20-page": {
     "POST": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "girls-basketball-2026-11-20-page",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-20-page-POST",
@@ -103,7 +103,12 @@
           "alertedAt": "2026-11-21T12:54:28.184Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461509577,
+      "uuid": "-3214628104676619924",
+      "scheduledAt": "2026-12-09T14:19:45-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3214628104676619924",
+      "providerStatus": "PENDING"
     },
     "STORY": {
       "status": "claimed",
