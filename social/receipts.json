@@ -85,192 +85,352 @@
   },
   "girls-basketball-2026-11-20-page": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-11-20-page",
       "format": "POST",
-      "blockedAt": "2026-11-21T12:54:28.184Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/b30bcae83af53deced7f606567032d65b516d81d/social/cards/girls-basketball-2026-11-20-page/feed.jpg",
-      "alertedAt": "2026-11-21T12:54:28.184Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-20-page-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-11-20-page/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-11-20-page",
+          "format": "POST",
+          "blockedAt": "2026-11-21T12:54:28.184Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/b30bcae83af53deced7f606567032d65b516d81d/social/cards/girls-basketball-2026-11-20-page/feed.jpg",
+          "alertedAt": "2026-11-21T12:54:28.184Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-11-20-page",
       "format": "STORY",
-      "blockedAt": "2026-11-21T12:54:28.184Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/b30bcae83af53deced7f606567032d65b516d81d/social/cards/girls-basketball-2026-11-20-page/story.jpg",
-      "alertedAt": "2026-11-21T12:54:28.184Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-20-page-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-11-20-page/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-11-20-page",
+          "format": "STORY",
+          "blockedAt": "2026-11-21T12:54:28.184Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/b30bcae83af53deced7f606567032d65b516d81d/social/cards/girls-basketball-2026-11-20-page/story.jpg",
+          "alertedAt": "2026-11-21T12:54:28.184Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "girls-basketball-2026-11-21-chinle": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-11-21-chinle",
       "format": "POST",
-      "blockedAt": "2026-11-22T03:53:31.701Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/ee28041e522cc7c31728302a287619dec1506800/social/cards/girls-basketball-2026-11-21-chinle/feed.jpg",
-      "alertedAt": "2026-11-22T03:53:31.701Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-21-chinle-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-11-21-chinle/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-11-21-chinle",
+          "format": "POST",
+          "blockedAt": "2026-11-22T03:53:31.701Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/ee28041e522cc7c31728302a287619dec1506800/social/cards/girls-basketball-2026-11-21-chinle/feed.jpg",
+          "alertedAt": "2026-11-22T03:53:31.701Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-11-21-chinle",
       "format": "STORY",
-      "blockedAt": "2026-11-22T03:53:31.701Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/ee28041e522cc7c31728302a287619dec1506800/social/cards/girls-basketball-2026-11-21-chinle/story.jpg",
-      "alertedAt": "2026-11-22T03:53:31.701Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-21-chinle-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-11-21-chinle/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-11-21-chinle",
+          "format": "STORY",
+          "blockedAt": "2026-11-22T03:53:31.701Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/ee28041e522cc7c31728302a287619dec1506800/social/cards/girls-basketball-2026-11-21-chinle/story.jpg",
+          "alertedAt": "2026-11-22T03:53:31.701Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "basketball-2026-11-24-valley": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-11-24-valley",
       "format": "POST",
-      "blockedAt": "2026-11-25T07:24:50Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/9e6f29158a4bb5a5c2be62fcb84265dafc705e28/social/cards/basketball-2026-11-24-valley/feed.jpg",
-      "alertedAt": "2026-11-25T07:24:50Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-11-24-valley/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-11-24-valley",
+          "format": "POST",
+          "blockedAt": "2026-11-25T07:24:50Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/9e6f29158a4bb5a5c2be62fcb84265dafc705e28/social/cards/basketball-2026-11-24-valley/feed.jpg",
+          "alertedAt": "2026-11-25T07:24:50Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-11-24-valley",
       "format": "STORY",
-      "blockedAt": "2026-11-25T07:24:50Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/9e6f29158a4bb5a5c2be62fcb84265dafc705e28/social/cards/basketball-2026-11-24-valley/story.jpg",
-      "alertedAt": "2026-11-25T07:24:50Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-11-24-valley/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-11-24-valley",
+          "format": "STORY",
+          "blockedAt": "2026-11-25T07:24:50Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/9e6f29158a4bb5a5c2be62fcb84265dafc705e28/social/cards/basketball-2026-11-24-valley/story.jpg",
+          "alertedAt": "2026-11-25T07:24:50Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "girls-basketball-2026-12-01-wayne": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-12-01-wayne",
       "format": "POST",
-      "blockedAt": "2026-12-02T04:24:20Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d7909b8526138964fec496fa75786e4578185df3/social/cards/girls-basketball-2026-12-01-wayne/feed.jpg",
-      "alertedAt": "2026-12-02T04:24:20Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-01-wayne-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-12-01-wayne/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-12-01-wayne",
+          "format": "POST",
+          "blockedAt": "2026-12-02T04:24:20Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d7909b8526138964fec496fa75786e4578185df3/social/cards/girls-basketball-2026-12-01-wayne/feed.jpg",
+          "alertedAt": "2026-12-02T04:24:20Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-12-01-wayne",
       "format": "STORY",
-      "blockedAt": "2026-12-02T04:24:20Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d7909b8526138964fec496fa75786e4578185df3/social/cards/girls-basketball-2026-12-01-wayne/story.jpg",
-      "alertedAt": "2026-12-02T04:24:20Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-01-wayne-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-12-01-wayne/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-12-01-wayne",
+          "format": "STORY",
+          "blockedAt": "2026-12-02T04:24:20Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d7909b8526138964fec496fa75786e4578185df3/social/cards/girls-basketball-2026-12-01-wayne/story.jpg",
+          "alertedAt": "2026-12-02T04:24:20Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "basketball-2026-12-01-bryce-valley": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-01-bryce-valley",
       "format": "POST",
-      "blockedAt": "2026-12-02T06:36:40Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/96810e9d58f2072127eeaab8bd6baf7ff66a72c4/social/cards/basketball-2026-12-01-bryce-valley/feed.jpg",
-      "alertedAt": "2026-12-02T06:36:40Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-01-bryce-valley-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-01-bryce-valley/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-01-bryce-valley",
+          "format": "POST",
+          "blockedAt": "2026-12-02T06:36:40Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/96810e9d58f2072127eeaab8bd6baf7ff66a72c4/social/cards/basketball-2026-12-01-bryce-valley/feed.jpg",
+          "alertedAt": "2026-12-02T06:36:40Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-01-bryce-valley",
       "format": "STORY",
-      "blockedAt": "2026-12-02T06:36:40Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/96810e9d58f2072127eeaab8bd6baf7ff66a72c4/social/cards/basketball-2026-12-01-bryce-valley/story.jpg",
-      "alertedAt": "2026-12-02T06:36:40Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-01-bryce-valley-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-01-bryce-valley/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-01-bryce-valley",
+          "format": "STORY",
+          "blockedAt": "2026-12-02T06:36:40Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/96810e9d58f2072127eeaab8bd6baf7ff66a72c4/social/cards/basketball-2026-12-01-bryce-valley/story.jpg",
+          "alertedAt": "2026-12-02T06:36:40Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "basketball-2026-12-04-pinon": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-04-pinon",
       "format": "POST",
-      "blockedAt": "2026-12-05T04:03:58Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-pinon/feed.jpg",
-      "alertedAt": "2026-12-05T04:03:58Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-pinon-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-04-pinon/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-04-pinon",
+          "format": "POST",
+          "blockedAt": "2026-12-05T04:03:58Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-pinon/feed.jpg",
+          "alertedAt": "2026-12-05T04:03:58Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-04-pinon",
       "format": "STORY",
-      "blockedAt": "2026-12-05T04:03:58Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-pinon/story.jpg",
-      "alertedAt": "2026-12-05T04:03:58Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-pinon-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-04-pinon/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-04-pinon",
+          "format": "STORY",
+          "blockedAt": "2026-12-05T04:03:58Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-pinon/story.jpg",
+          "alertedAt": "2026-12-05T04:03:58Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "basketball-2026-12-04-el-capitan": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-04-el-capitan",
       "format": "POST",
-      "blockedAt": "2026-12-05T04:03:58Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-el-capitan/feed.jpg",
-      "alertedAt": "2026-12-05T04:03:58Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-el-capitan-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-04-el-capitan/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-04-el-capitan",
+          "format": "POST",
+          "blockedAt": "2026-12-05T04:03:58Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-el-capitan/feed.jpg",
+          "alertedAt": "2026-12-05T04:03:58Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "basketball-2026-12-04-el-capitan",
       "format": "STORY",
-      "blockedAt": "2026-12-05T04:03:58Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-el-capitan/story.jpg",
-      "alertedAt": "2026-12-05T04:03:58Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-el-capitan-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/basketball-2026-12-04-el-capitan/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "basketball-2026-12-04-el-capitan",
+          "format": "STORY",
+          "blockedAt": "2026-12-05T04:03:58Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f783e64ec85673cd498ebb177ca90739f6dee6a8/social/cards/basketball-2026-12-04-el-capitan/story.jpg",
+          "alertedAt": "2026-12-05T04:03:58Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   },
   "girls-basketball-2026-12-04-wasatch": {
     "POST": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-12-04-wasatch",
       "format": "POST",
-      "blockedAt": "2026-12-09T21:05:13Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "alertedAt": "2026-12-09T21:05:13Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-04-wasatch-POST",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-12-04-wasatch/feed-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-12-04-wasatch",
+          "format": "POST",
+          "blockedAt": "2026-12-09T21:05:13Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "alertedAt": "2026-12-09T21:05:13Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     },
     "STORY": {
-      "status": "blocked",
+      "status": "claimed",
       "gameId": "girls-basketball-2026-12-04-wasatch",
       "format": "STORY",
-      "blockedAt": "2026-12-09T21:05:13Z",
-      "blocker": "automatic-artwork-branding",
-      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
-      "alertedAt": "2026-12-09T21:05:13Z",
-      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+      "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-04-wasatch-STORY",
+      "claimedAt": "2026-12-09T21:17:38.208Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/a5b2f74dd39527da5ec91c814423cd61ab01ffe0/social/cards/girls-basketball-2026-12-04-wasatch/story-v3.jpg",
+      "history": [
+        {
+          "status": "blocked",
+          "gameId": "girls-basketball-2026-12-04-wasatch",
+          "format": "STORY",
+          "blockedAt": "2026-12-09T21:05:13Z",
+          "blocker": "automatic-artwork-branding",
+          "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+          "alertedAt": "2026-12-09T21:05:13Z",
+          "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+        }
+      ]
     }
   }
 }
