@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: win-watch-social
           fetch-depth: 0
@@ -27,7 +27,10 @@ jobs:
           /usr/bin/python3 social/render.py
           git add -- social/cards/
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="Kanab Win Watch" -c user.email="howdy@kanabsports.com" commit -m "Render verified win graphics"
+          # A concurrent receipt update can require a rebase and a new committer identity.
+          git config --local user.name "Kanab Win Watch"
+          git config --local user.email "howdy@kanabsports.com"
+          git commit -m "Render verified win graphics"
           for delay in 1 2 4; do
             git pull --rebase origin win-watch-social
             if git push origin HEAD:refs/heads/win-watch-social; then exit 0; fi
