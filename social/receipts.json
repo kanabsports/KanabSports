@@ -85,7 +85,7 @@
   },
   "girls-basketball-2026-11-20-page": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-11-20-page",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-20-page-POST",
@@ -108,10 +108,12 @@
       "uuid": "-3214628104676619924",
       "scheduledAt": "2026-12-09T14:19:45-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3214628104676619924",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/Dgvh92RDfRF/",
+      "verifiedAt": "2026-12-09T21:21:52.092Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-11-20-page",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-20-page-STORY",
@@ -134,12 +136,14 @@
       "uuid": "1109280655233271542",
       "scheduledAt": "2026-12-09T14:20:17-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=1109280655233271542",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048603973455532176",
+      "verifiedAt": "2026-12-09T21:21:52.092Z"
     }
   },
   "girls-basketball-2026-11-21-chinle": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-11-21-chinle",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-21-chinle-POST",
@@ -162,10 +166,12 @@
       "uuid": "-8932148250414264953",
       "scheduledAt": "2026-12-09T14:20:24-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-8932148250414264953",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/Dgvh_DzEZEu/",
+      "verifiedAt": "2026-12-09T21:21:52.092Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-11-21-chinle",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-21-chinle-STORY",
@@ -188,12 +194,14 @@
       "uuid": "-3404146524492184590",
       "scheduledAt": "2026-12-09T14:20:32-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3404146524492184590",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604054774688615",
+      "verifiedAt": "2026-12-09T21:21:52.092Z"
     }
   },
   "basketball-2026-11-24-valley": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-11-24-valley",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-POST",
@@ -216,7 +224,9 @@
       "uuid": "8995369819112948604",
       "scheduledAt": "2026-12-09T14:20:40-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=8995369819112948604",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviAMYjccR/",
+      "verifiedAt": "2026-12-09T21:21:52.092Z"
     },
     "STORY": {
       "status": "pending",
