@@ -57,6 +57,17 @@ def render(g, height):
     line(g["sport"].upper(),1008,base+96,27,410,anchor="rm")
     line(g["team"].upper(),64,base+319,168)
     line("WIN!",60,base+482,224,color=CREAM)
+    if "basketball" in g["sport"].lower():
+        # Keep the ball clear of long team names and the score panel.
+        x, y, r = 872, base + 497, 101
+        box = (x-r, y-r, x+r, y+r)
+        d.ellipse(box, fill="#ff8735", outline=INK, width=8)
+        for offset in (-148, 148):
+            start = -42 if offset < 0 else 138
+            d.arc((x+offset-r, y-r, x+offset+r, y+r), start, start+84, fill=INK, width=7)
+        d.line((x-r,y,x+r,y),fill=INK,width=7)
+        d.line((x,y-r,x,y+r),fill=INK,width=7)
+        d.ellipse(box, outline=CREAM, width=3)
     d.rectangle((62,base+620,1018,base+906), fill=INK)
     d.rectangle((62,base+620,1018,base+632), fill=RED)
     for i,(name,score) in enumerate([("KANAB",g["teamScore"]),(g["opponent"].upper(),g["opponentScore"])]):
@@ -66,7 +77,7 @@ def render(g, height):
     d.line((90,base+764,985,base+764),fill="#4d4142",width=2)
     day=date.fromisoformat(g["date"])
     line(f"FINAL   /   {day:%b} {day.day}, {day.year}".upper(),65,base+962,25,515)
-    line("@kanabsports",1010,base+962,25,340,anchor="rm")
+    line("#sGoCowboys   @kanabsports",1010,base+962,25,440,anchor="rm")
     return im
 
 
