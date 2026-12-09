@@ -165,7 +165,7 @@
       "providerStatus": "PENDING"
     },
     "STORY": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "girls-basketball-2026-11-21-chinle",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-11-21-chinle-STORY",
@@ -183,7 +183,12 @@
           "alertedAt": "2026-11-22T03:53:31.701Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461510454,
+      "uuid": "-3404146524492184590",
+      "scheduledAt": "2026-12-09T14:20:32-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3404146524492184590",
+      "providerStatus": "PENDING"
     }
   },
   "basketball-2026-11-24-valley": {
