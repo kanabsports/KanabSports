@@ -375,7 +375,7 @@
   },
   "basketball-2026-12-04-pinon": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-04-pinon",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-pinon-POST",
@@ -398,10 +398,12 @@
       "uuid": "-3795262682942651397",
       "scheduledAt": "2026-12-09T14:21:48-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3795262682942651397",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviLvEDSbm/",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-04-pinon",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-pinon-STORY",
@@ -424,12 +426,14 @@
       "uuid": "521205862816433681",
       "scheduledAt": "2026-12-09T14:21:56-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=521205862816433681",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604933431309027",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     }
   },
   "basketball-2026-12-04-el-capitan": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-04-el-capitan",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-el-capitan-POST",
@@ -452,10 +456,12 @@
       "uuid": "5261117229283820901",
       "scheduledAt": "2026-12-09T14:22:02-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=5261117229283820901",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviLwvFvPC/",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-04-el-capitan",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-el-capitan-STORY",
@@ -478,12 +484,14 @@
       "uuid": "-7129020292353212187",
       "scheduledAt": "2026-12-09T14:22:09-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-7129020292353212187",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604933515202616",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     }
   },
   "girls-basketball-2026-12-04-wasatch": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-12-04-wasatch",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-04-wasatch-POST",
@@ -505,10 +513,12 @@
       "uuid": "5066838682343655775",
       "scheduledAt": "2026-12-09T14:22:16-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=5066838682343655775",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviMYnF7g3/",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-12-04-wasatch",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-04-wasatch-STORY",
@@ -530,7 +540,9 @@
       "uuid": "-513928601297596492",
       "scheduledAt": "2026-12-09T14:22:25-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-513928601297596492",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048605063413206804",
+      "verifiedAt": "2026-12-09T21:23:49.598Z"
     }
   }
 }
