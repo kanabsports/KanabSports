@@ -106,5 +106,17 @@
     "publishedAt": "2026-12-05T04:02:43Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/inter-state/basketball/game/el-capitan-colorado-city-az-vs-kanab-ut/12-4-2026/?c=a70367af-e7b1-4102-b9d5-10a4af0263cd"
+  },
+  {
+    "id": "girls-basketball-2026-12-04-wasatch",
+    "sport": "Girls Basketball",
+    "team": "Lady Cowboys",
+    "opponent": "Wasatch",
+    "teamScore": 42,
+    "opponentScore": 28,
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-09T21:04:41Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-wasatch-heber-city/12-4-2026/?c=e5a98119-dfe1-4c60-80e8-7e8a318fc873"
   }
 ]
