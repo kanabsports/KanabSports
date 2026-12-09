@@ -229,7 +229,7 @@
       "verifiedAt": "2026-12-09T21:21:52.092Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-11-24-valley",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-11-24-valley-STORY",
@@ -252,12 +252,14 @@
       "uuid": "7722695406861765554",
       "scheduledAt": "2026-12-09T14:21:00-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7722695406861765554",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604429553194792",
+      "verifiedAt": "2026-12-09T21:22:51.806Z"
     }
   },
   "girls-basketball-2026-12-01-wayne": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-12-01-wayne",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-01-wayne-POST",
@@ -280,10 +282,12 @@
       "uuid": "-2515304922253406652",
       "scheduledAt": "2026-12-09T14:21:07-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-2515304922253406652",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviEdVkV6T/",
+      "verifiedAt": "2026-12-09T21:22:51.806Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "girls-basketball-2026-12-01-wayne",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-01-wayne-STORY",
@@ -306,12 +310,14 @@
       "uuid": "2218197749871822454",
       "scheduledAt": "2026-12-09T14:21:14-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=2218197749871822454",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604429838410970",
+      "verifiedAt": "2026-12-09T21:22:51.806Z"
     }
   },
   "basketball-2026-12-01-bryce-valley": {
     "POST": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-01-bryce-valley",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-01-bryce-valley-POST",
@@ -334,10 +340,12 @@
       "uuid": "8328168608317654577",
       "scheduledAt": "2026-12-09T14:21:22-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=8328168608317654577",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgviFHbFtNu/",
+      "verifiedAt": "2026-12-09T21:22:51.806Z"
     },
     "STORY": {
-      "status": "pending",
+      "status": "published",
       "gameId": "basketball-2026-12-01-bryce-valley",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-01-bryce-valley-STORY",
@@ -360,7 +368,9 @@
       "uuid": "-18696584224619842",
       "scheduledAt": "2026-12-09T14:21:29-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-18696584224619842",
-      "providerStatus": "PENDING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048604554761490087",
+      "verifiedAt": "2026-12-09T21:22:51.806Z"
     }
   },
   "basketball-2026-12-04-pinon": {
