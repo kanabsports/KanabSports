@@ -488,7 +488,7 @@
       "providerStatus": "PENDING"
     },
     "STORY": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "girls-basketball-2026-12-04-wasatch",
       "format": "STORY",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-girls-basketball-2026-12-04-wasatch-STORY",
@@ -505,7 +505,12 @@
           "alertedAt": "2026-12-09T21:05:13Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461512689,
+      "uuid": "-513928601297596492",
+      "scheduledAt": "2026-12-09T14:22:25-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-513928601297596492",
+      "providerStatus": "PENDING"
     }
   }
 }
