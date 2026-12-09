@@ -409,7 +409,7 @@
   },
   "basketball-2026-12-04-el-capitan": {
     "POST": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "basketball-2026-12-04-el-capitan",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-04-el-capitan-POST",
@@ -427,7 +427,12 @@
           "alertedAt": "2026-12-05T04:03:58Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461512189,
+      "uuid": "5261117229283820901",
+      "scheduledAt": "2026-12-09T14:22:02-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=5261117229283820901",
+      "providerStatus": "PENDING"
     },
     "STORY": {
       "status": "claimed",
