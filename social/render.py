@@ -85,11 +85,17 @@ if __name__ == "__main__":
     games = json.loads((ROOT / "social/games.json").read_text())
     if len({g["id"] for g in games}) != len(games):
         raise ValueError("Duplicate game IDs")
+    receipts_path = ROOT / "social/receipts.json"
+    receipts = json.loads(receipts_path.read_text()) if receipts_path.exists() else {}
     for g in games:
         validate(g)
         folder = OUT / g["id"]
         folder.mkdir(parents=True, exist_ok=True)
+        # Correct blocked artwork without replacing any original or published asset.
+        blocked = any(r.get("blocker") == "automatic-artwork-branding" and r.get("status") == "blocked"
+                      for r in receipts.get(g["id"], {}).values() if isinstance(r, dict))
+        suffix = "-v3" if blocked else ""
         for name, h in [("feed",1080),("story",1920)]:
-            path = folder / (name+".jpg")
+            path = folder / (name+suffix+".jpg")
             if not path.exists():
                 render(g,h).save(path, quality=91, optimize=True, progressive=False)
