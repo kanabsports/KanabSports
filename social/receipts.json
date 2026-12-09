@@ -250,5 +250,27 @@
       "alertedAt": "2026-12-05T04:03:58Z",
       "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
     }
+  },
+  "girls-basketball-2026-12-04-wasatch": {
+    "POST": {
+      "status": "blocked",
+      "gameId": "girls-basketball-2026-12-04-wasatch",
+      "format": "POST",
+      "blockedAt": "2026-12-09T21:05:13Z",
+      "blocker": "automatic-artwork-branding",
+      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+      "alertedAt": "2026-12-09T21:05:13Z",
+      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+    },
+    "STORY": {
+      "status": "blocked",
+      "gameId": "girls-basketball-2026-12-04-wasatch",
+      "format": "STORY",
+      "blockedAt": "2026-12-09T21:05:13Z",
+      "blocker": "automatic-artwork-branding",
+      "details": "Automatic renderer lacks the requested sport-ball celebration style; Story artwork also lacks required #sGoCowboys. No Metricool submission made.",
+      "alertedAt": "2026-12-09T21:05:13Z",
+      "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
+    }
   }
 }
