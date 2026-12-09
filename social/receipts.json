@@ -301,7 +301,7 @@
   },
   "basketball-2026-12-01-bryce-valley": {
     "POST": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "basketball-2026-12-01-bryce-valley",
       "format": "POST",
       "claimId": "branding-fix-2026-12-09T21:17:38.208Z-vfkllzkt98a-basketball-2026-12-01-bryce-valley-POST",
@@ -319,7 +319,12 @@
           "alertedAt": "2026-12-02T06:36:40Z",
           "nextAction": "Update the automatic card template to the approved sport-ball style with visible #sGoCowboys and render corrected assets while preserving originals."
         }
-      ]
+      ],
+      "metricoolId": 461511436,
+      "uuid": "8328168608317654577",
+      "scheduledAt": "2026-12-09T14:21:22-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=8328168608317654577",
+      "providerStatus": "PENDING"
     },
     "STORY": {
       "status": "claimed",
