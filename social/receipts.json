@@ -544,5 +544,23 @@
       "url": "https://www.instagram.com/stories/kanabsports/4048605063413206804",
       "verifiedAt": "2026-12-09T21:23:49.598Z"
     }
+  },
+  "basketball-2026-12-09-escalante": {
+    "POST": {
+      "status": "claimed",
+      "gameId": "basketball-2026-12-09-escalante",
+      "format": "POST",
+      "claimId": "2026-12-10T07:05:39.289Z-tii092jyq4h-POST",
+      "claimedAt": "2026-12-10T07:05:39.289Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/0906febcecbdded06944b125abac758e7ba59243/social/cards/basketball-2026-12-09-escalante/feed.jpg"
+    },
+    "STORY": {
+      "status": "claimed",
+      "gameId": "basketball-2026-12-09-escalante",
+      "format": "STORY",
+      "claimId": "2026-12-10T07:05:39.289Z-tii092jyq4h-STORY",
+      "claimedAt": "2026-12-10T07:05:39.289Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/0906febcecbdded06944b125abac758e7ba59243/social/cards/basketball-2026-12-09-escalante/story.jpg"
+    }
   }
 }
