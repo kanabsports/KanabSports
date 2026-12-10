@@ -547,12 +547,16 @@
   },
   "basketball-2026-12-09-escalante": {
     "POST": {
-      "status": "claimed",
+      "status": "submitted",
       "gameId": "basketball-2026-12-09-escalante",
       "format": "POST",
       "claimId": "2026-12-10T07:05:39.289Z-tii092jyq4h-POST",
       "claimedAt": "2026-12-10T07:05:39.289Z",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/0906febcecbdded06944b125abac758e7ba59243/social/cards/basketball-2026-12-09-escalante/feed.jpg"
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/0906febcecbdded06944b125abac758e7ba59243/social/cards/basketball-2026-12-09-escalante/feed.jpg",
+      "metricoolId": 461967519,
+      "uuid": "7361684180034473525",
+      "scheduledAt": "2026-12-10T00:07:53-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7361684180034473525"
     },
     "STORY": {
       "status": "claimed",
