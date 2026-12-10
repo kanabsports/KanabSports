@@ -547,7 +547,7 @@
   },
   "basketball-2026-12-09-escalante": {
     "POST": {
-      "status": "submitted",
+      "status": "published",
       "gameId": "basketball-2026-12-09-escalante",
       "format": "POST",
       "claimId": "2026-12-10T07:05:39.289Z-tii092jyq4h-POST",
@@ -557,7 +557,9 @@
       "uuid": "7361684180034473525",
       "scheduledAt": "2026-12-10T00:07:53-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7361684180034473525",
-      "providerStatus": "PUBLISHING"
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgwlPiSlzNn/",
+      "verifiedAt": "2026-12-10T07:09:45.800Z"
     },
     "STORY": {
       "status": "published",
