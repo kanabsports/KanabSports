@@ -118,5 +118,17 @@
     "publishedAt": "2026-12-09T21:04:41Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-wasatch-heber-city/12-4-2026/?c=e5a98119-dfe1-4c60-80e8-7e8a318fc873"
+  },
+  {
+    "id": "basketball-2026-12-09-escalante",
+    "sport": "Basketball",
+    "team": "Cowboys",
+    "opponent": "Escalante",
+    "teamScore": 79,
+    "opponentScore": 41,
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-10T07:04:57.052Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/escalante-vs-kanab/12-9-2026/?c=fd309a33-1d05-496c-ad01-6b42930d8ac3"
   }
 ]
