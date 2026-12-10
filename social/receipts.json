@@ -556,10 +556,11 @@
       "metricoolId": 461967519,
       "uuid": "7361684180034473525",
       "scheduledAt": "2026-12-10T00:07:53-07:00",
-      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7361684180034473525"
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=7361684180034473525",
+      "providerStatus": "PUBLISHING"
     },
     "STORY": {
-      "status": "submitted",
+      "status": "published",
       "gameId": "basketball-2026-12-09-escalante",
       "format": "STORY",
       "claimId": "2026-12-10T07:05:39.289Z-tii092jyq4h-STORY",
@@ -568,7 +569,10 @@
       "metricoolId": 461967698,
       "uuid": "-6497953108314731665",
       "scheduledAt": "2026-12-10T00:08:13-07:00",
-      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-6497953108314731665"
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-6497953108314731665",
+      "providerStatus": "PUBLISHED",
+      "url": "https://www.instagram.com/stories/kanabsports/4048899862929676383",
+      "verifiedAt": "2026-12-10T07:09:02.895Z"
     }
   }
 }
