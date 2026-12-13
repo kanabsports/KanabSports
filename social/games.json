@@ -130,5 +130,17 @@
     "publishedAt": "2026-12-10T07:04:57.052Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/escalante-vs-kanab/12-9-2026/?c=fd309a33-1d05-496c-ad01-6b42930d8ac3"
+  },
+  {
+    "id": "girls-basketball-2026-12-11-millard",
+    "sport": "Girls Basketball",
+    "team": "Lady Cowboys",
+    "opponent": "Millard",
+    "teamScore": 47,
+    "opponentScore": 40,
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-13T17:04:58.877Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-millard-fillmore/12-11-2026/?c=205b6f1a-5cb0-4398-87d5-680178ab6064"
   }
 ]
