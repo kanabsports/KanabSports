@@ -579,7 +579,7 @@
   },
   "girls-basketball-2026-12-11-millard": {
     "POST": {
-      "status": "publishing",
+      "status": "pending",
       "gameId": "girls-basketball-2026-12-11-millard",
       "format": "POST",
       "claimId": "2026-12-13T17:05:54.550Z-igkw7snc0up-POST",
@@ -589,11 +589,18 @@
       "uuid": "-3352920567262068650",
       "scheduledAt": "2026-12-13T10:08:05-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3352920567262068650",
-      "providerStatus": "PUBLISHING",
-      "lastCheckedAt": "2026-12-13T17:09:41.737Z"
+      "providerStatus": "ERROR",
+      "lastCheckedAt": "2026-12-13T17:10:38.685Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "alertedAt": "2026-12-13T17:10:38.685Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before retrying only unpublished formats.",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false
     },
     "STORY": {
-      "status": "publishing",
+      "status": "pending",
       "gameId": "girls-basketball-2026-12-11-millard",
       "format": "STORY",
       "claimId": "2026-12-13T17:06:33.824Z-mqybo3a9mz9-STORY",
@@ -603,8 +610,15 @@
       "uuid": "-2392796085209119681",
       "scheduledAt": "2026-12-13T10:08:40-07:00",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-2392796085209119681",
-      "providerStatus": "PUBLISHING",
-      "lastCheckedAt": "2026-12-13T17:09:41.737Z"
+      "providerStatus": "ERROR",
+      "lastCheckedAt": "2026-12-13T17:10:38.685Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "alertedAt": "2026-12-13T17:10:38.685Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before retrying only unpublished formats.",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false
     }
   }
 }
