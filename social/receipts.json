@@ -576,5 +576,15 @@
       "url": "https://www.instagram.com/stories/kanabsports/4048899862929676383",
       "verifiedAt": "2026-12-10T07:09:02.895Z"
     }
+  },
+  "girls-basketball-2026-12-11-millard": {
+    "POST": {
+      "status": "claimed",
+      "gameId": "girls-basketball-2026-12-11-millard",
+      "format": "POST",
+      "claimId": "2026-12-13T17:05:54.550Z-igkw7snc0up-POST",
+      "claimedAt": "2026-12-13T17:05:54.550Z",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/edadeed29ca21a11159b2e4fb369a86a94225f47/social/cards/girls-basketball-2026-12-11-millard/feed.jpg"
+    }
   }
 }
