@@ -579,12 +579,17 @@
   },
   "girls-basketball-2026-12-11-millard": {
     "POST": {
-      "status": "claimed",
+      "status": "pending",
       "gameId": "girls-basketball-2026-12-11-millard",
       "format": "POST",
       "claimId": "2026-12-13T17:05:54.550Z-igkw7snc0up-POST",
       "claimedAt": "2026-12-13T17:05:54.550Z",
-      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/edadeed29ca21a11159b2e4fb369a86a94225f47/social/cards/girls-basketball-2026-12-11-millard/feed.jpg"
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/edadeed29ca21a11159b2e4fb369a86a94225f47/social/cards/girls-basketball-2026-12-11-millard/feed.jpg",
+      "metricoolId": 466455382,
+      "uuid": "-3352920567262068650",
+      "scheduledAt": "2026-12-13T10:08:05-07:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7530083&openWithPostUuid=-3352920567262068650",
+      "providerStatus": "PENDING"
     }
   }
 }
