@@ -620,5 +620,37 @@
       "capacityPeriod": "2026-12",
       "publicationVerified": false
     }
+  },
+  "girls-basketball-2026-12-12-american-heritage": {
+    "POST": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-12-american-heritage",
+      "format": "POST",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d6a91b8292ce0cd3e23e997b33d98725314dbb56/social/cards/girls-basketball-2026-12-12-american-heritage/feed.jpg",
+      "blockedAt": "2026-12-14T16:07:22Z",
+      "lastCheckedAt": "2026-12-14T16:07:22Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-14T16:07:22Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    },
+    "STORY": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-12-american-heritage",
+      "format": "STORY",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d6a91b8292ce0cd3e23e997b33d98725314dbb56/social/cards/girls-basketball-2026-12-12-american-heritage/story.jpg",
+      "blockedAt": "2026-12-14T16:07:22Z",
+      "lastCheckedAt": "2026-12-14T16:07:22Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-14T16:07:22Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    }
   }
 }
