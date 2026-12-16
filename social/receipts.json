@@ -652,5 +652,37 @@
       "alertedAt": "2026-12-14T16:07:22Z",
       "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
     }
+  },
+  "girls-basketball-2026-12-15-parowan": {
+    "POST": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-15-parowan",
+      "format": "POST",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/c9e78a2f8d8b17c28777d1ddbfec93a69f1ebaa7/social/cards/girls-basketball-2026-12-15-parowan/feed.jpg",
+      "blockedAt": "2026-12-16T07:06:12Z",
+      "lastCheckedAt": "2026-12-16T07:06:12Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-16T07:06:12Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    },
+    "STORY": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-15-parowan",
+      "format": "STORY",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/c9e78a2f8d8b17c28777d1ddbfec93a69f1ebaa7/social/cards/girls-basketball-2026-12-15-parowan/story.jpg",
+      "blockedAt": "2026-12-16T07:06:12Z",
+      "lastCheckedAt": "2026-12-16T07:06:12Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-16T07:06:12Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    }
   }
 }
