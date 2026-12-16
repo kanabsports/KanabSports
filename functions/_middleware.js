@@ -19,7 +19,7 @@ export async function onRequest(context) {
   if(preview && !['/api/owner-demo','/api/admin-auth'].includes(url0.pathname)){
     if(!roles.includes(preview)||!await owner(context.request,context.env)){
       if(['/admin','/admin.html','/admin/'].includes(url0.pathname))return new Response(null,{status:302,headers:{Location:'/admin?sign_in=1','Cache-Control':'no-store','Set-Cookie':'ks_owner_demo=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0'}});
-      return new Response(url0.pathname.startsWith('/api/')?JSON.stringify({error:'Owner session expired. Sign in as howdy@kanabsports.com.'}):'Owner session expired. Open /admin to sign in as howdy@kanabsports.com.',{status:401,headers:{'Content-Type':url0.pathname.startsWith('/api/')?'application/json':'text/plain','Cache-Control':'no-store','Set-Cookie':'ks_owner_demo=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0'}});
+      return new Response(url0.pathname.startsWith('/api/')?JSON.stringify({error:'Admin session expired. Sign in with your authorized email.'}):'Admin session expired. Open /admin to sign in with your authorized email.',{status:401,headers:{'Content-Type':url0.pathname.startsWith('/api/')?'application/json':'text/plain','Cache-Control':'no-store','Set-Cookie':'ks_owner_demo=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0'}});
     }
     if(url0.pathname.startsWith('/api/'))return demoApi(context.request,context.env,preview);
     if(!['GET','HEAD'].includes(context.request.method))return new Response('Demo mode: real submissions are disabled.',{status:403});

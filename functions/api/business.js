@@ -1,4 +1,4 @@
-const OWNER_EMAIL='howdy@kanabsports.com';
+import {authenticate} from '../_lib/admin-access.js';
 
 export async function onRequestGet({request,env}){
   if(!env.SPORTS_DB)return json({error:'Database unavailable.'},503);
@@ -115,9 +115,6 @@ async function seedStartingLedger(db){
   for(const s of seeds)await db.prepare(`INSERT OR IGNORE INTO business_transactions (id,type,date,amount,category,vendor,description,source,created_at) VALUES (?,?,?,?,?,?,?,?,datetime('now'))`).bind(...s).run();
 }
 
-async function authenticate(request,db){await authSchema(db);const cookie=request.headers.get('Cookie')||'',match=cookie.match(/(?:^|;\s*)ks_admin=([^;]+)/);if(!match)return null;const hash=await sha256(decodeURIComponent(match[1]));return db.prepare(`SELECT email FROM admin_sessions WHERE token_hash=? AND email=? AND datetime(expires_at)>datetime('now') LIMIT 1`).bind(hash,OWNER_EMAIL).first()}
-async function authSchema(db){await db.prepare(`CREATE TABLE IF NOT EXISTS admin_sessions (id TEXT PRIMARY KEY,email TEXT NOT NULL,token_hash TEXT NOT NULL UNIQUE,expires_at TEXT NOT NULL,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)`).run()}
-async function sha256(v){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return Array.from(new Uint8Array(h),b=>b.toString(16).padStart(2,'0')).join('')}
 function clean(v,max=500){return String(v||'').replace(/[\u0000-\u001F\u007F]/g,' ').trim().slice(0,max)}
 function cleanDate(v,allowBlank=false){const s=clean(v,20);if(!s)return allowBlank?'':'';return /^\d{4}-\d{2}-\d{2}$/.test(s)?s:''}
 function cleanEmail(v){const s=clean(v,254).toLowerCase();return !s||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s)?s:''}

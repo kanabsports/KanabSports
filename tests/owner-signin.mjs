@@ -16,7 +16,7 @@ const other=await postCoach('login','another@example.com');assert.equal(other.st
 await auth.onRequestGet({request:new Request('https://kanabsports.com/api/admin-auth'),env:{SPORTS_DB:db}});
 const hash=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('existing-session'))).toString('hex');
 sql.prepare("INSERT INTO admin_sessions VALUES ('owner','howdy@kanabsports.com',?,'2099-01-01',CURRENT_TIMESTAMP)").run(hash);
-const save=await dashboard.onRequestPost({request:new Request('https://kanabsports.com/api/admin-dashboard',{method:'POST',headers:{Cookie:'ks_admin=existing-session','Content-Type':'application/json'},body:JSON.stringify({action:'set_password',password:'Owner test password 123!'})}),env:{SPORTS_DB:db}});
+const save=await dashboard.onRequestPost({request:new Request('https://kanabsports.com/api/admin-dashboard',{method:'POST',headers:{Origin:'https://kanabsports.com',Cookie:'ks_admin=existing-session','Content-Type':'application/json'},body:JSON.stringify({action:'set_password',password:'Owner test password 123!'})}),env:{SPORTS_DB:db}});
 assert.equal((await save.json()).success,true);
 const actualFetch=globalThis.fetch;globalThis.fetch=async url=>{assert.equal(String(url),'https://challenges.cloudflare.com/turnstile/v0/siteverify');return Response.json({success:true})};
 try{

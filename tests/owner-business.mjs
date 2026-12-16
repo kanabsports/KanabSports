@@ -2,8 +2,7 @@
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync } from 'node:fs';
-const source=readFileSync(new URL('../functions/api/business.js',import.meta.url),'utf8');
-const api=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+import * as api from '../functions/api/business.js';
 function database(){const sql=new DatabaseSync(':memory:');return {sql,async batch(statements){sql.exec('BEGIN');try{const results=[];for(const statement of statements)results.push(await statement.run());sql.exec('COMMIT');return results}catch(e){sql.exec('ROLLBACK');throw e}},prepare(query){return {args:[],bind(...args){this.args=args;return this},async run(){return sql.prepare(query).run(...this.args)},async first(){return sql.prepare(query).get(...this.args)},async all(){return {results:sql.prepare(query).all(...this.args)}}}}}}
 async function session(db){db.sql.exec('CREATE TABLE admin_sessions (id TEXT PRIMARY KEY,email TEXT,token_hash TEXT UNIQUE,expires_at TEXT,created_at TEXT)');const hash=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('test-session'))).toString('hex');db.sql.prepare("INSERT INTO admin_sessions VALUES ('test','howdy@kanabsports.com',?,'2099-01-01',CURRENT_TIMESTAMP)").run(hash)}
 const db=database();await session(db);

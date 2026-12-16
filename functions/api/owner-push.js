@@ -1,5 +1,6 @@
 import {keys,digest,validEndpoint,sendPush} from '../_lib/web-push.js';
 import {ownerPushSchema,getOwner} from '../_lib/owner-push.js';
+import {PRIMARY_OWNER_EMAIL} from '../_lib/admin-access.js';
 const json=(body,status=200)=>new Response(JSON.stringify(body),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
 export async function onRequest({request,env}){
   if(!env.SPORTS_DB)return json({error:'Owner notifications are unavailable.'},503);
@@ -20,7 +21,10 @@ export async function onRequest({request,env}){
     stage='device';const device=await db.prepare('SELECT * FROM owner_push_devices WHERE id=?').bind(id).first();
     if(device&&(device.email!==owner.email||device.token_hash!==tokenHash))return json({error:'This subscription does not match this device. Reset browser notification permission and try again.'},409);
     if(action==='subscribe'){
-      stage='subscribe';await db.prepare(`INSERT INTO owner_push_devices(id,email,endpoint,token_hash,updated) VALUES(?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET updated=excluded.updated`).bind(id,owner.email,endpoint,tokenHash,Date.now()).run();return json({success:true});
+      stage='subscribe';const saved=await db.prepare(`INSERT INTO owner_push_devices(id,email,endpoint,token_hash,updated)
+        SELECT ?1,?2,?3,?4,?5 WHERE ?2=?6 OR EXISTS (SELECT 1 FROM admin_grants WHERE email=?2 AND grant_id=?7 AND status='active')
+        ON CONFLICT(id) DO UPDATE SET updated=excluded.updated`).bind(id,owner.email,endpoint,tokenHash,Date.now(),PRIMARY_OWNER_EMAIL,owner.grantId).run();
+      return saved.meta?.changes?json({success:true}):json({error:'Admin access is no longer active.'},401);
     }
     if(action==='unsubscribe'){
       await db.prepare('DELETE FROM owner_push_devices WHERE id=? AND email=? AND token_hash=?').bind(id,owner.email,tokenHash).run();return json({success:true});

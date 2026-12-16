@@ -2,7 +2,7 @@ import {owner,roles,demoCookie,resetDemo} from '../_lib/owner-demo.js';
 import {json} from '../_lib/coach-auth.js';
 export async function onRequestPost({request,env}){
  if(request.headers.get('Origin')!==new URL(request.url).origin)return json({error:'Open your owner console to continue.'},403);
- if(!await owner(request,env))return json({error:'Sign in as howdy@kanabsports.com first.'},401);
+ if(!await owner(request,env))return json({error:'Sign in to your authorized admin account first.'},401);
  let body;try{body=await request.json()}catch{return json({error:'Invalid request.'},400)}
  if(body.action==='remember')return json({success:true}); // Launching a preview never postpones the sign-in check.
  if(body.action==='reset'){await resetDemo(env.SPORTS_DB);return json({success:true});}
