@@ -166,5 +166,17 @@
     "publishedAt": "2026-12-16T07:04:58Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/kanab-vs-parowan/12-15-2026/?c=7bc62556-0a48-4f0b-8e28-2c5dfe59b06e"
+  },
+  {
+    "id": "basketball-2026-12-16-parowan",
+    "sport": "Basketball",
+    "team": "Cowboys",
+    "opponent": "Parowan",
+    "teamScore": 60,
+    "opponentScore": 50,
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-17T06:04:34Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/kanab-vs-parowan/12-16-2026/?c=cbab727d-b9d6-4266-900f-61faf8237def"
   }
 ]
