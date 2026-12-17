@@ -684,5 +684,37 @@
       "alertedAt": "2026-12-16T07:06:12Z",
       "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
     }
+  },
+  "basketball-2026-12-16-parowan": {
+    "POST": {
+      "status": "pending",
+      "gameId": "basketball-2026-12-16-parowan",
+      "format": "POST",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d57cfabee41881c12921ea904bf6dda27004e0d1/social/cards/basketball-2026-12-16-parowan/feed.jpg",
+      "blockedAt": "2026-12-17T06:05:27Z",
+      "lastCheckedAt": "2026-12-17T06:05:27Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-17T06:05:27Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    },
+    "STORY": {
+      "status": "pending",
+      "gameId": "basketball-2026-12-16-parowan",
+      "format": "STORY",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/d57cfabee41881c12921ea904bf6dda27004e0d1/social/cards/basketball-2026-12-16-parowan/story.jpg",
+      "blockedAt": "2026-12-17T06:05:27Z",
+      "lastCheckedAt": "2026-12-17T06:05:27Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-17T06:05:27Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    }
   }
 }
