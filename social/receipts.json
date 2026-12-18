@@ -716,5 +716,37 @@
       "alertedAt": "2026-12-17T06:05:27Z",
       "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
     }
+  },
+  "girls-basketball-2026-12-17-enterprise": {
+    "POST": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-17-enterprise",
+      "format": "POST",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f6606f010125339675a026d001a30914cfd12f13/social/cards/girls-basketball-2026-12-17-enterprise/feed.jpg",
+      "blockedAt": "2026-12-18T19:05:43Z",
+      "lastCheckedAt": "2026-12-18T19:05:43Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-18T19:05:43Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    },
+    "STORY": {
+      "status": "pending",
+      "gameId": "girls-basketball-2026-12-17-enterprise",
+      "format": "STORY",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/f6606f010125339675a026d001a30914cfd12f13/social/cards/girls-basketball-2026-12-17-enterprise/story.jpg",
+      "blockedAt": "2026-12-18T19:05:43Z",
+      "lastCheckedAt": "2026-12-18T19:05:43Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-18T19:05:43Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    }
   }
 }
