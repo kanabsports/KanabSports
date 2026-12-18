@@ -178,5 +178,17 @@
     "publishedAt": "2026-12-17T06:04:34Z",
     "level": "win",
     "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/game/kanab-vs-parowan/12-16-2026/?c=cbab727d-b9d6-4266-900f-61faf8237def"
+  },
+  {
+    "id": "girls-basketball-2026-12-17-enterprise",
+    "sport": "Girls Basketball",
+    "team": "Lady Cowboys",
+    "opponent": "Enterprise",
+    "teamScore": 58,
+    "opponentScore": 48,
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-18T19:04:55Z",
+    "level": "win",
+    "maxprepsUrl": "https://www.maxpreps.com/ut/basketball/girls/game/enterprise-vs-kanab/12-17-2026/?c=b7a5d469-2a31-4eaa-bad9-22db6335b21a"
   }
 ]
