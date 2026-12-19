@@ -748,5 +748,37 @@
       "alertedAt": "2026-12-18T19:05:43Z",
       "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
     }
+  },
+  "basketball-2026-12-18-enterprise": {
+    "POST": {
+      "status": "pending",
+      "gameId": "basketball-2026-12-18-enterprise",
+      "format": "POST",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/4dfe2dac255701e3ed33ea3b693eeb592e6ddc76/social/cards/basketball-2026-12-18-enterprise/feed.jpg",
+      "blockedAt": "2026-12-19T06:05:15Z",
+      "lastCheckedAt": "2026-12-19T06:05:15Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-19T06:05:15Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    },
+    "STORY": {
+      "status": "pending",
+      "gameId": "basketball-2026-12-18-enterprise",
+      "format": "STORY",
+      "mediaUrl": "https://raw.githubusercontent.com/kanabsports/KanabSports/4dfe2dac255701e3ed33ea3b693eeb592e6ddc76/social/cards/basketball-2026-12-18-enterprise/story.jpg",
+      "blockedAt": "2026-12-19T06:05:15Z",
+      "lastCheckedAt": "2026-12-19T06:05:15Z",
+      "blocker": "metricool-monthly-quota",
+      "details": "You have reached your Metricool account limit. Confirmed by existing December planner errors; no submission made for this format while capacity remains unchanged.",
+      "quotaConfirmedAt": "2026-12-13T17:10:38.685Z",
+      "capacityPeriod": "2026-12",
+      "publicationVerified": false,
+      "alertedAt": "2026-12-19T06:05:15Z",
+      "nextAction": "Wait for monthly capacity to reset; reconcile planner and receipts before submitting only unpublished formats."
+    }
   }
 }
